@@ -50,20 +50,26 @@ If the initial card in a hand is of the Trumps suit, then each player must play 
 This can be negated however, if the player has any of the three highest ranked cards (the Five, the Jack and the Ace of Hearts). This only applies if the card initially played is lower in rank than the special card in the player's hand. 
 
 #### Examples
-##### Example 1
+##### 1. Played card is not a special Trumps card, player only has immune cards
 If the initial card played is the Queen of Trumps, and the player has the Jack of Trumps, then the player can play another valid card instead of the Jack. Even if the Jack is the player's only Trump card, they can still withhold it.
 
-##### Example 2
+##### 2. Played card is Ace of Hearts
 If the initial card is the Ace of Hearts, then the player could withhold both the Five and the Jack of Trumps.
 
-##### Example 3
+##### 3. Played card is Jack of Trumps
 If the initial card is the Jack of Trumps, then the player can withhold the Five of Trumps, but must play the Ace of Hearts if it is their only Trump card.
 
-##### Example 4
+##### 4. Played card is Five of Trumps
 If the initial card is the Five of Trumps, then the player must play any Trump card they have, even if they only have the Ace of Hearts or Jack of Trumps.
 
 ### Robbing
-To do...
+In a standard game of Twenty Five, the Trump card can be robbed at the beginning of the hand only under specific circumstances. This means that the eligible player can drop one of their current cards and replace it with the trump card.
 
-### Reneging
-To do...
+#### Trump card is NOT the Ace of Trumps
+In this case, the Trump card can be robbed if the player has the Ace of Trumps.
+
+#### Trump card IS the Ace of Trumps
+In this case, the dealer has the option of robbing the Trump card.
+
+### Additional conditions/bonuses under other rules:
+There can be additional rules if the winning score is Thirty or Forty Five. In those games, the dealer can also steal the card if the Trump card is the King, overriding a player who has the Ace of Trumps. Also, if the Trump card is the Ace, then the dealer gets a free five points.
