@@ -1,3 +1,3 @@
 Welcome to the TwentyFiveWeb wiki!
 
-### [Game Rules](https://github.com/worhello/TwentyFiveWeb/wiki/GameRules)
+### [Game Rules](https://github.com/worhello/TwentyFiveWeb/wiki/Game-Rules)
